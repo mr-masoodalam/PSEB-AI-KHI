@@ -1,0 +1,2 @@
+Model,Parameters,Sklearn Test Accuracy (%),Handwriting Accuracy (%),Accuracy Gap (pp)
+Baseline CNN,1210,95.55555582046509,57.999998331069946,37.55555748939514

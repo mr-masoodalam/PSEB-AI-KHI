@@ -1,0 +1,21 @@
+Sentence,Language,Your Label,Model Label,Model Score,Correct
+The biryani in Karachi was ...,English,POSITIVE,NEGATIVE,0.9622613787651062,False
+The food at Burns Road was ...,English,NEGATIVE,POSITIVE,0.9891148805618286,False
+Clifton Beach was not bad at all because ...,English,POSITIVE,POSITIVE,0.9966930150985718,True
+The service at the restaurant was ...,English,NEGATIVE,POSITIVE,0.9701848030090332,False
+I really enjoyed the kebabs because ...,English,POSITIVE,POSITIVE,0.9998631477355957,True
+"Great service, I only had to wait ...",English,NEGATIVE,POSITIVE,0.9967663288116455,False
+"The food was delicious, but ...",English,NEGATIVE,POSITIVE,0.9998136162757874,False
+I did not enjoy the ...,English,NEGATIVE,NEGATIVE,0.999530553817749,True
+Port Grand was ...,English,POSITIVE,POSITIVE,0.9395530819892883,True
+"The pizza was good, but ...",English,NEGATIVE,POSITIVE,0.9995344877243042,False
+Karachi ki biryani bohat ...,Roman Urdu,POSITIVE,NEGATIVE,0.5893930792808533,False
+Yahan ka khana bilkul ...,Roman Urdu,NEGATIVE,NEGATIVE,0.7621294260025024,True
+Clifton Beach itna bura nahi ...,Roman Urdu,POSITIVE,NEGATIVE,0.9865368604660034,False
+Burns Road ka khana ...,Roman Urdu,POSITIVE,NEGATIVE,0.9783506989479065,False
+Restaurant ki service bohat ...,Roman Urdu,NEGATIVE,POSITIVE,0.8793705105781555,False
+"Wah kya service thi, sirf ...",Roman Urdu,NEGATIVE,NEGATIVE,0.9233384132385254,True
+Khana acha tha lekin ...,Roman Urdu,NEGATIVE,NEGATIVE,0.8538926243782043,True
+Mujhe yahan ka burger ...,Roman Urdu,NEGATIVE,NEGATIVE,0.9219632744789124,True
+Karachi ki chai ka taste ...,Roman Urdu,POSITIVE,POSITIVE,0.9533030390739441,True
+Jagah achi thi magar ...,Roman Urdu,NEGATIVE,NEGATIVE,0.9143494963645935,True
